@@ -14,9 +14,9 @@ This project was developed using Python, OpenCV, MediaPipe, and Pygame.
 
 ## 📸 Preview
 
-> Tambahkan screenshot atau GIF demo di sini.
+> See how to play.
 
-![Preview](screenshots/gameplay.gif)
+![Preview](recordgif/gameplay.gif)
 
 ---
 

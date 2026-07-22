@@ -49,11 +49,10 @@ gesture-quiz-ai/
 │
 ├── assets/
 │   ├── correct.mp3
-│   ├── wrong.mp3
-│   └── bg.mp3
+│   └── wrong.mp3
 │
-├── screenshots/
-│   └── gameplay.png
+├── recordgif/
+│   └── gameplay.gif
 │
 ├── main.py
 ├── hand_tracker.py
@@ -73,13 +72,13 @@ gesture-quiz-ai/
 Clone repository
 
 ```bash
-git clone https://github.com/azmilramadhan/gesture-quiz-ai.git
+git clone https://github.com/azmilramadhan/hand-gesture-quiz-python.git
 ```
 
 Masuk ke folder project
 
 ```bash
-cd gesture-quiz-ai
+cd gesture-quiz-python
 ```
 
 Install dependencies
